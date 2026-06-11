@@ -6,6 +6,10 @@ ssh() {
   gcloud compute ssh openclaw-gateway --zone=asia-southeast1-a
 }
 
+get_ssh_config() {
+  gcloud compute config-ssh --project=cellular-line-490018-f9
+}
+
 deploy(){
   ./scripts/deploy_gateway.sh openclaw-gateway asia-southeast1-a
 }
